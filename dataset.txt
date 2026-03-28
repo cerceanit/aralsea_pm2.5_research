@@ -1,0 +1,27 @@
+# =============================================
+# DATASETS USED IN Aral Sea PM2.5 FORECASTING
+# =============================================
+
+1. MERRA-2 Aerosol Fields
+   - Variables: DUSMASS, DUCMASS, DUSCATAU, SSSCATAU + AOD 550nm
+   - Grid: 39 × 49 (0.5° resolution)
+   - Period: 2015-01-01 to 2021-12-31
+
+2. ERA5 Meteorological Drivers (split into 4 datasets)
+   - Variables: u10, v10, t2m, blh, tp
+   - Original resolution: 0.25° × 0.25°, hourly → daily mean
+
+3. CAMS PM2.5 Reanalysis
+   
+   - Variable: pm2p5 (converted to µg/m³)
+   - Resolution: 0.75° × 0.75°, 3-hourly → daily mean
+
+4. Copernicus Soil Water Index (SWI)
+   
+   - Variable: SWI layer 0 (surface soil moisture)
+   - Resolution: 0.1° × 0.1°, daily
+
+# =============================================
+# Total: 13 input channels after fusion
+# 4 MERRA-2 + 5 ERA5 + 1 SWI + 2 seasonal encodings + 1 PM2.5 lag
+# =============================================
